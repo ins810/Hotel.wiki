@@ -1,1 +1,2 @@
-Welcome to the d wiki!
+El tema de la página es sobre un hotel, lo que diferenciaría la página sería la implementación de un sistema de ubicación de lugares de interés cerca del hotel, incluyendo recomendaciones de personas. Por 
+ejemplo, si hay un restaurante cerca del hotel, los usuarios del mismo podrán dejar su feedback para facilitarle la estadía al turista. 
